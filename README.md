@@ -2,6 +2,16 @@
 
 A web application built with Python and Django for tracking personal daily expenses, monitoring monthly budgets, and viewing category breakdowns. Built for **CSC 226: Web Database Applications** (Fall 2026).
 
+## Team & Contributions
+
+| Member | What They Worked On |
+|---|---|
+| **Samuel** | App setup, PythonAnywhere hosting, local DB config, dark mode flash fix, and live demo |
+| **Jacob** | MySQL tables, database rules & indexes, login/password security, and keeping user data separate |
+| **Saad** | Project overview, system design, budget bar, spending chart, search/CSV export, and dark/light mode |
+
+> **Note:** We worked together in shared sessions and most of the pushed code came from my local desktop.
+
 ## Features
 
 - **User Accounts:** Registration, login, and logout using Django session authentication.
