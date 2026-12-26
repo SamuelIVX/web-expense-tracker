@@ -1,0 +1,13 @@
+# Shared verification managed by SamuelIVX/workflows
+name: python-django
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    uses: SamuelIVX/workflows/.github/workflows/python-django.yml@d63956362f3897f0bc1c23d7c8a67935122af92e # v1.0.1
+    with:
+      version: '3.13'
